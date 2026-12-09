@@ -411,7 +411,7 @@ Details worth knowing if you plan to fork these.
 - **LSP Plugins**, **Calf Studio Gear**, **DeepFilterNet**, **zita-convolver**, **SoundTouch** — their respective licences.
 - *Razor Surround* is a third-party impulse response included for convenience; check its own terms before redistributing.
 
-Licensed **GPL-3.0**, required for compatibility with the JamesDSP-derived HRTF data.
+Licensed [0BSD](LICENSE); `joe0bloggs-realistic-surround.irs` keeps JamesDSP's GPL-3.0, and *Razor Surround* its own terms.
 
 ---
 
